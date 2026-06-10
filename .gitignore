@@ -1,0 +1,25 @@
+# Compiled files
+*.class
+target/
+out/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+
+# Local configuration
+application.properties
+local.properties
+
+# Maven
+log/
+temp/

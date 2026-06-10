@@ -58,10 +58,15 @@ disposable.dispose(); // Отмена подписки
 
 ## 6. Пример использования
 Observable.just(1, 2, 3, 4, 5)
+
 .subscribeOn(new IoScheduler())
+
 .filter(x -> x % 2 == 0)
+
 .map(x -> x * 10)
+
 .observeOn(new SingleThreadScheduler())
+
 .subscribe(
 result -> System.out.println(result),
 error -> System.err.println(error),
